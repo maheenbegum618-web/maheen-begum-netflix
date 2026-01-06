@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix India – Watch TV Shows Online, Watch Movies Online</title>
+
+    <!-- Netflix favicon -->
+    <link rel="icon" type="image/png" href="https://assets.nflxext.com/us/ffe/siteui/common/icons/nficon2016.png">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background-color: black;
+            color: white;
+        }
+
+        /* HERO SECTION */
+        .hero{
+            height: 100vh;
+            background-image:
+            linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+            url("https://assets.nflxext.com/ffe/siteui/vlv3/d13e2d55-5cdd-48c0-a55b-4b292d0b9889/web/IN-en-20251229-TRIFECTA-perspective_d7edcd70-4cfd-441c-858c-c5e400ed6c2b_large.jpg");
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        /* NAVBAR */
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+        }
+
+        .logo{
+            width: 150px;
+        }
+
+        .nav-right{
+            display: flex;
+            gap: 15px;
+        }
+
+        select{
+            background: transparent;
+            color: white;
+            border: 1px solid white;
+            padding: 6px 10px;
+        }
+
+        .signin{
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 7px 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* HERO CONTENT */
+        .hero-content{
+            height: calc(100vh - 80px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero-content h1{
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .hero-content h2{
+            font-size: 1.5rem;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p{
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        /* EMAIL FORM */
+        .email-box{
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .email-box input{
+            padding: 15px;
+            width: 280px;
+            border: none;
+            font-size: 1rem;
+        }
+
+        .email-box button{
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 15px 20px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="hero">
+
+        <!-- NAVBAR -->
+        <nav class="navbar">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Logonetflix.png" class="logo" alt="Netflix">
+
+            <div class="nav-right">
+                <select>
+                    <option>English</option>
+                    <option>हिन्दी</option>
+                </select>
+                <button class="signin">Sign In</button>
+            </div>
+        </nav>
+
+        <!-- HERO CONTENT -->
+        <div class="hero-content">
+            <h1>Unlimited movies, TV shows and more</h1>
+            <h2>Starts at ₹149. Cancel at any time.</h2>
+            <p>Ready to watch? Enter your email to create or restart your membership.</p>
+
+            <div class="email-box">
+                <input type="email" placeholder="Email address">
+                <button>Get Started ></button>
+            </div>
+        </div>
+
+    </section>
+
+</body>
+</html>
